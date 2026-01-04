@@ -1,16 +1,28 @@
-# React + Vite
+<h1>Travel App - React Routing App</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p>With Mobile and tablet responsive.</p>
 
-Currently, two official plugins are available:
+<h2>Home Page</h2>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img width="1366" height="2085" alt="home" src="https://github.com/user-attachments/assets/1aac51d8-ca4d-41b6-8cfa-83d3c8e3eefd" />
 
-## React Compiler
+<h2>Destinations Page</h2>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<img width="1366" height="2352" alt="destinations" src="https://github.com/user-attachments/assets/b6fc3891-e53d-4900-aae4-5bf138381c69" />
 
-## Expanding the ESLint configuration
+<h2>Travel Packages Page</h2>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<img width="1366" height="2644" alt="travel-packages" src="https://github.com/user-attachments/assets/22a99686-d313-4f1f-b966-6d12ca3c1ffd" />
+
+<h2>About Page</h2>
+
+<img width="1366" height="2809" alt="about" src="https://github.com/user-attachments/assets/3dab282d-b559-4c75-804a-1a327296b63a" />
+
+<h2>Gallery Page</h2>
+
+<img width="1366" height="2329" alt="gallery" src="https://github.com/user-attachments/assets/e742163c-a56e-40df-9bb0-f49adff7ef9f" />
+
+<h2>Contact Page</h2>
+
+<img width="1366" height="2336" alt="Contact" src="https://github.com/user-attachments/assets/b97ce7f8-5881-4b5c-9527-9733a7f68f96" />
+
