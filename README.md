@@ -8,11 +8,11 @@
 
 <h2>Destinations Page</h2>
 
-<img width="1366" height="2352" alt="destinations" src="https://github.com/user-attachments/assets/b6fc3891-e53d-4900-aae4-5bf138381c69" />
+<img width="1366" height="1906" alt="destinations" src="https://github.com/user-attachments/assets/7c2163ee-25b5-46ce-bb1f-bff5ee752200" />
 
 <h2>Travel Packages Page</h2>
 
-<img width="1366" height="2644" alt="travel-packages" src="https://github.com/user-attachments/assets/22a99686-d313-4f1f-b966-6d12ca3c1ffd" />
+<img width="1366" height="2387" alt="screencapture-localhost-5173-travel-packages-2026-01-04-13_24_14" src="https://github.com/user-attachments/assets/55556958-0bd7-4d84-853b-ba64ef39dff1" />
 
 <h2>About Page</h2>
 
