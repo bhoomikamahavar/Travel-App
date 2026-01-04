@@ -1,0 +1,22 @@
+.footerLogoTitle{
+    margin-bottom: 20px;   
+    font-weight: 600; 
+}
+.footerTitle{
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.footerMenu{
+    margin-bottom: 10px;
+}
+.socialMenu{
+    margin-bottom: 10px;
+}
+.formInput{
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.formButton{
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}

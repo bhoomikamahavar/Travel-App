@@ -1,0 +1,17 @@
+.formWidth{
+    width: 70%;
+    margin: 0 auto;
+}
+/* Tablet Media Query (max-width: 768px) */
+@media (max-width: 768px) {
+    .formWidth{
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+/* For very small mobile (<576px) */
+@media (max-width: 576px) {
+    .formWidth{
+        width: 100%;
+    }
+}

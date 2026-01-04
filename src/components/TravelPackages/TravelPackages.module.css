@@ -1,0 +1,161 @@
+/* travelPackagePageHeader */
+.travelPackagePageHeader{
+    background-image: url("");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    text-align: center;    
+}
+.travelPackagePageHeader::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Overlay with 50% opacity */
+    z-index: 1;
+}
+.travelPackageContent{
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+.travelPackageTitle{
+    font-size: 42px;
+    line-height: 52px;
+    color: white;
+    margin-bottom: 30px;
+}
+.travelPackageSubtitle{
+    font-size: 18px;
+    line-height: 28px;
+    color: white;
+    margin-bottom: 30px;
+}
+.travelPackageFormContent{
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+.travelPackagesform{
+  padding: 20px 10px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+/* Featured Packages */
+.packageTitle{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+.packageDuration{
+    font-size: 16px;
+    line-height: 26px;
+    color: #555;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.packagePrice{
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+/* All Travel Packages */
+.travelPackageBox{
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: all 0.3s ease-in;
+}
+.travelPackageBoxImg{
+    position: relative;
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+     transition: all 0.3s ease-in;
+}
+.travelPackageBoxContent{
+    height: 300px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: none;
+     transition: all 0.3s ease-in;
+}
+.travelPackageBox:hover .travelPackageBoxContent{
+    display: flex;
+    transition: all 0.3s ease-in;
+}
+.travelPackageBoxTitle{
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.travelPackageBoxDuration{
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 0;
+}
+/* Pagination */
+.Pagination{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    gap: 20px;
+    list-style: none;
+}
+.pageLink {
+    background-color: #dadada !important;
+    color: #000000 !important;
+    border-color: #dadada !important;
+    padding: 10px;
+    width: 40px;
+    border-radius: 50%;
+    text-align: center;
+}
+.pageLink:hover {
+  background-color: #0d6efd !important;
+  color: #ffffff !important;
+  border-color: #0d6efd !important;
+}
+.pageLink.activePage {
+  background-color: #0d6efd !important;
+  color: #ffffff !important;
+  border-color: #0d6efd !important;
+}
+/* Tablet Media Query (max-width: 768px) */
+@media (max-width: 768px) {
+    .travelPackageFormContent{
+        display: none;
+    }
+}
+/* For very small mobile (<576px) */
+@media (max-width: 576px) {
+    /* form */
+    .travelPackagesform{
+        width: 90%;
+        margin: 0 auto;        
+    }
+    select{
+        margin-bottom: 10px;
+    }
+}
